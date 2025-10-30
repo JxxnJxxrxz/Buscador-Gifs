@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de GIFs con GIPHY API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Buscador de GIFs</h1>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Escribe un tema de búsqueda..." class="search-field">
+            <button id="search-button">Buscar GIFs</button>
+        </div>
+
+        <div id="results-container" class="gifs-grid">
+            </div>
+
+        <div class="pagination-container">
+            <button id="prev-button" disabled>Anterior</button>
+            <button id="next-button" disabled>Siguiente</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Desarrollado con la API de GIPHY</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
